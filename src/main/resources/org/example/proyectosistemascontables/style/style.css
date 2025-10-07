@@ -1,0 +1,100 @@
+
+.table-cell {
+    -fx-text-fill: white; /* Azul para el texto de las celdas */
+    -fx-background-color:  #2C3539;
+     /*linear-gradient(to right, #3B0A45, #2C3539, #121212)*/
+    -fx-font-weight: bold;  /* Hacer el texto en negrita */
+    -fx-font-size: 14px;    /* Ajustar el tamaño de la fuente */
+}
+
+#btnEliminar{
+-fx-font-size: 12px;    /* Ajustar el tamaño de la fuente */
+}
+#btnEditar{
+-fx-font-size: 12px;    /* Ajustar el tamaño de la fuente */
+}
+.table-column-header {
+    -fx-text-fill: #FF5733; /* Color naranja */
+    -fx-font-weight: bold;  /* Hacer el texto en negrita */
+    -fx-font-size: 14px;    /* Ajustar el tamaño de la fuente */
+}
+
+.combo-box {
+    -fx-background-color: #ff5733;
+    -fx-text-fill: white;
+    -fx-border-color: #00ff00;
+    -fx-border-width: 2px;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+}
+
+.combo-box .arrow {
+    -fx-background-color: #ff5733;
+}
+
+.text-field {
+
+    -fx-background-radius: 15;   /* Radio de las esquinas redondeadas */
+    -fx-border-color: #4CAF50;   /* Color del borde */
+    -fx-border-width: 2;         /* Grosor del borde */
+    -fx-border-radius: 15;       /* Esquinas redondeadas también para el borde */
+}
+.password-field {
+    -fx-background-radius: 15;   /* Radio de las esquinas redondeadas */
+    -fx-border-color: #4CAF50;   /* Color del borde */
+    -fx-border-width: 2;         /* Grosor del borde */
+    -fx-border-radius: 15;       /* Esquinas redondeadas también para el borde */
+}
+
+/* Estilo para el DatePicker */
+.date-picker {
+    -fx-background-color:  #3B0A45; /* Fondo de color naranja */
+    -fx-text-fill: Black; /* Texto en blanco */
+    -fx-border-color: #00ff00; /* Borde verde */
+    -fx-border-width: 2px; /* Borde de 2px */
+}
+
+/* Estilo cuando se muestra el pop-up del calendario (el calendario emergente) */
+.date-picker .text-field {
+    -fx-background-color:  #333333; /* Fondo morado */
+    -fx-text-fill: white; /* Texto en blanco */
+    -fx-border-color: #00ff00; /* Borde verde */
+    -fx-border-width: 2px; /* Borde de 2px */
+}
+
+/* Estilo para los botones de navegación del calendario */
+.date-picker .arrow-button {
+    -fx-background-color:  #3B0A45; /* Fondo del botón de flecha */
+    -fx-border-color: #00ff00; /* Borde verde */
+    -fx-border-width: 2px;
+}
+
+/* Opcional: Puedes también ajustar la apariencia de los días en el calendario */
+.date-picker .calendar-popup .day-cell {
+    -fx-background-color: transparent; /* Fondo transparente para las celdas de días */
+    -fx-text-fill: black; /* Texto negro en las celdas */
+}
+
+.date-picker .calendar-popup .day-cell:hover {
+    -fx-background-color: #00ff00; /* Color verde al pasar el mouse por encima */
+    -fx-text-fill: white; /* Texto blanco al pasar el mouse */
+}
+
+/* Cambiar el tamaño del ProgressIndicator */
+.progress-indicator {
+    -fx-progress-color: #4CAF50; /* Color de la barra de progreso */
+    /*-fx-accent: #4CAF50;  Color de acento (el color de la barra de progreso) */
+   /* -fx-pref-width: 200px; /* Ancho preferido */
+   /* -fx-pref-height: 200px; /* Alto preferido */
+}
+
+/* Personalizar el anillo circular */
+.progress-indicator .indicator {
+   /* -fx-background-color: transparent;  El fondo de la "rueda" del indicador */
+    -fx-border-color: #4CAF50; /* Color del borde */
+    /*-fx-border-width: 5px; /* Ancho del borde */
+   /* -fx-border-style: solid; /* Estilo del borde */
+}
