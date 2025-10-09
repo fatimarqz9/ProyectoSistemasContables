@@ -68,7 +68,7 @@
                   </AnchorPane>
                   <ImageView fitHeight="247.0" fitWidth="246.0" layoutX="215.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="215.0" AnchorPane.rightAnchor="217.459912109375">
                      <image>
-                        <Image url="@img/Gemini_Generated_Image_cgcih7cgcih7cgci-Photoroom.png" />
+                        <Image url="@img/aurum.png" />
                      </image>
                   </ImageView>
                </children>
