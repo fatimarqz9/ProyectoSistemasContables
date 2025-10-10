@@ -25,6 +25,9 @@ public class ContadorController {
     private AnchorPane anchorRegistrar;
 
     @FXML
+    private AnchorPane anchorRegistrarPartida;
+
+    @FXML
     private AnchorPane anchords;
 
     @FXML
@@ -35,6 +38,9 @@ public class ContadorController {
 
     @FXML
     private Button btnPrincipal;
+
+    @FXML
+    private Button btnRegistrarPartida;
 
     @FXML
     private Button btnlibrodiario;
@@ -63,8 +69,10 @@ public class ContadorController {
     public void initialize(){
 
         botones.put(1, new Pair<>(btnPrincipal, anchords));
-        botones.put(2, new Pair<>(btnlibrodiario, anchorAdministrar));
-        botones.put(3, new Pair<>(btnLibroMayor, anchorRegistrar));
+        botones.put(2, new Pair<>(btnRegistrarPartida, anchorRegistrarPartida));
+        botones.put(3, new Pair<>(btnlibrodiario, anchorAdministrar));
+        botones.put(4, new Pair<>(btnLibroMayor, anchorRegistrar));
+
         // Agrega más botones aquí cuando tengas más
         // botones.put(3, new Pair<>(btnUsuarios, anchorUsuarios)); etc.
 
@@ -90,9 +98,34 @@ public class ContadorController {
             }
         });
 
-        this.btnlibrodiario.setOnAction(e -> {
+        this.btnRegistrarPartida.setOnAction(e->{
             cambiarColor(this.boton, 2);
             this.boton = 2;
+            try {
+                FXMLLoader loader = new FXMLLoader(getClass().getResource("Contador/RegistrarPartida.fxml"));
+                Parent vista = loader.load();
+
+                // Pasar datos al controlador del nuevo FXML
+//                UsuariosController controlador = loader.getController();
+//                controlador.recibirID(Id);
+
+                // Reemplazar el contenido del AnchorPane
+                AnchorMostrar.getChildren().setAll(vista);
+
+                // Opcional: Anclar la vista cargada a todos los bordes
+                AnchorPane.setTopAnchor(vista, 0.0);
+                AnchorPane.setBottomAnchor(vista, 0.0);
+                AnchorPane.setLeftAnchor(vista, 0.0);
+                AnchorPane.setRightAnchor(vista, 0.0);
+
+            } catch (IOException exception) {
+                exception.printStackTrace();
+            }
+        });
+
+        this.btnlibrodiario.setOnAction(e -> {
+            cambiarColor(this.boton, 3);
+            this.boton = 3;
 
             try {
                 FXMLLoader loader = new FXMLLoader(getClass().getResource("Contador/libroDiario.fxml"));
@@ -118,8 +151,8 @@ public class ContadorController {
         });
 
         this.btnLibroMayor.setOnAction(e->{
-            cambiarColor(this.boton, 3);
-            this.boton = 3;
+            cambiarColor(this.boton, 4);
+            this.boton = 4;
 
             try {
                 FXMLLoader loader = new FXMLLoader(getClass().getResource("/org/example/proyectosistemascontables/Contador/libroMayor.fxml"));
