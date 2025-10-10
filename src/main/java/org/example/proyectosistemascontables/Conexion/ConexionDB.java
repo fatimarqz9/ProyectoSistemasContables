@@ -5,9 +5,9 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class ConexionDB {
-    private static final String URL="jdbc:postgresql://localhost:5433/pruebaSIC";
+    private static final String URL="jdbc:postgresql://localhost:5432/pruebaSIC";
     private static final String USER="postgres";
-    private static final String PASS= "12345678";
+    private static final String PASS= "Amilcarito";
 
     public static Connection connection(){
         try {
