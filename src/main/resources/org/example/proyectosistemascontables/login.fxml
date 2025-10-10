@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.PasswordField?>
@@ -10,48 +11,73 @@
 <?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="649.0" prefWidth="1300.0" style="-fx-background-color: #095CC8;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.loginController">
+<AnchorPane prefHeight="800.0" prefWidth="1280.0" style="-fx-background-color: #00401b;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.loginController">
    <children>
-      <Label layoutX="703.0" layoutY="59.0" prefHeight="62.0" prefWidth="425.0" text="AURUM FINANCE" textFill="WHITE">
-         <font>
-            <Font name="System Bold" size="47.0" />
-         </font>
-      </Label>
-      <Label layoutX="834.0" layoutY="127.0" text="Inicio de sesión" textFill="WHITE">
-         <font>
-            <Font name="System Bold" size="26.0" />
-         </font>
-      </Label>
-      <TextField fx:id="txtUser" layoutX="683.0" layoutY="212.0" prefHeight="63.0" prefWidth="447.0" promptText="Usuario" style="-fx-background-color: #1974B0; -fx-text-fill: white;">
-         <font>
-            <Font name="System Bold" size="24.0" />
-         </font>
-      </TextField>
-      <StackPane alignment="CENTER_LEFT" layoutX="683.0" layoutY="309.0" prefHeight="95.0" prefWidth="447.0">
+      <StackPane layoutY="67.0" maxHeight="660.0" maxWidth="660.0" AnchorPane.leftAnchor="308.0" AnchorPane.rightAnchor="308.0">
          <children>
-            <TextField fx:id="txtPass" managed="true" maxWidth="Infinity" prefHeight="68.0" prefWidth="447.0" promptText="Contraseña" style="-fx-background-color: #1974B0; -fx-text-fill: white;" visible="false" StackPane.alignment="CENTER_LEFT">
-               <font>
-                  <Font name="System Bold" size="24.0" />
-               </font>
-            </TextField>
-            <PasswordField fx:id="txtpass1" maxWidth="Infinity" prefHeight="64.0" prefWidth="447.0" promptText="Contraseña" style="-fx-background-color: #1974B0; -fx-text-fill: white;" StackPane.alignment="CENTER_LEFT">
-               <font>
-                  <Font name="System Bold" size="24.0" />
-               </font>
-            </PasswordField>
-            <Button fx:id="btnOjo" StackPane.alignment="CENTER_RIGHT" maxHeight="46.0" prefHeight="36.0" prefWidth="39.0" style="-fx-background-color: transparent; -fx-text-fill: white;" />
+            <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="660.0" prefWidth="660.0" style="-fx-background-color: #FEFAE0; -fx-background-radius: 22; -fx-border-radius: 22; -fx-border-color: #D99201; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 4);" StackPane.alignment="CENTER">
+               <children>
+                  <AnchorPane layoutX="-16.0" layoutY="240.0" maxHeight="660.0" maxWidth="660.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="423.0" prefWidth="664.0" AnchorPane.leftAnchor="-16.0" AnchorPane.rightAnchor="-14.0">
+                     <children>
+                        <Label alignment="CENTER" layoutX="137.0" layoutY="20.0" prefHeight="62.0" prefWidth="406.0" text="AURUM FINANCE" textAlignment="CENTER" textFill="#00401b" textOverrun="CLIP" AnchorPane.leftAnchor="137.0" AnchorPane.rightAnchor="136.5999999999999">
+                           <font>
+                              <Font name="System Bold" size="47.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" contentDisplay="CENTER" layoutX="136.0" layoutY="98.0" text="Inicio de sesión" textFill="#00401b" textOverrun="CLIP" AnchorPane.leftAnchor="136.0" AnchorPane.rightAnchor="137.5999999999999">
+                           <font>
+                              <Font name="System Bold" size="26.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblID" layoutX="333.6000061035156" layoutY="382.0" opacity="0.0" text="ID" textFill="white" />
+                        <Label layoutX="91.0" layoutY="158.0" prefHeight="22.0" prefWidth="510.0" text="Ingrese el usuario:" textFill="#00401b" AnchorPane.leftAnchor="91.0" AnchorPane.rightAnchor="79.40000000000009">
+                           <font>
+                              <Font name="Tahoma Bold" size="17.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="txtUser" layoutX="91.0" layoutY="195.0" prefHeight="38.0" prefWidth="510.0" promptText="Usuario" style="-fx-border-color: #d99201; -fx-background-radius: 0; -fx-border-radius: 0; -fx-background-color: #FEFAE0; -fx-text-fill: #00401b; -fx-font-weight: bold; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 4);" stylesheets="@style/style.css" AnchorPane.leftAnchor="91.0" AnchorPane.rightAnchor="79.39999999999998">
+                           <font>
+                              <Font name="Tahoma" size="16.0" />
+                           </font>
+                        </TextField>
+                        <Label layoutX="91.0" layoutY="255.0" prefHeight="22.0" prefWidth="510.0" text="Ingrese la contraseña:" textFill="#00401b" AnchorPane.leftAnchor="91.0" AnchorPane.rightAnchor="79.0">
+                           <font>
+                              <Font name="Tahoma Bold" size="17.0" />
+                           </font>
+                        </Label>
+                        <StackPane alignment="CENTER_LEFT" layoutX="91.0" layoutY="278.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="51.0" prefWidth="518.0" AnchorPane.leftAnchor="91.0" AnchorPane.rightAnchor="79.0">
+                           <children>
+                              <TextField fx:id="txtPass" managed="true" maxWidth="Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="38.0" prefWidth="518.0" promptText="Contraseña" style="-fx-background-color: #FEFAE0; -fx-text-fill: #00401B; -fx-border-color: #d99201; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 4); -fx-font-weight: bold; -fx-border-width: 2;" visible="false" StackPane.alignment="CENTER_LEFT">
+                                 <font>
+                                    <Font name="Tahoma Bold" size="16.0" />
+                                 </font>
+                              </TextField>
+                              <PasswordField fx:id="txtpass1" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="38.0" prefWidth="518.0" promptText="Contraseña" style="-fx-text-fill: #00401B; -fx-border-radius: 0; -fx-background-radius: 0; -fx-background-color: #FEFAE0; -fx-border-width: 2; -fx-font-weight: bold; -fx-border-color: #d99201; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 4);" stylesheets="@style/style.css">
+                                 <font>
+                                    <Font name="Tahoma" size="16.0" />
+                                 </font>
+                              </PasswordField>
+                              <Button fx:id="btnOjo" alignment="CENTER_RIGHT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="28.0" prefWidth="31.0" style="-fx-background-color: #FEFAE0; -fx-text-fill: #00401B;" StackPane.alignment="CENTER_RIGHT">
+                                 <StackPane.margin>
+                                    <Insets right="10.0" />
+                                 </StackPane.margin></Button>
+                           </children>
+                        </StackPane>
+                        <Button fx:id="btnIngresar" alignment="CENTER" layoutX="221.0" layoutY="345.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="46.0" prefWidth="309.0" style="-fx-border-width: 2; -fx-background-color: #00401B; -fx-background-radius: 0; -fx-border-radius: 0; -fx-border-color: #D99201;" stylesheets="@style/style.css" text="Iniciar Sesión" textAlignment="CENTER" textFill="#fefae0" AnchorPane.leftAnchor="221.0" AnchorPane.rightAnchor="222.0">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </AnchorPane>
+                  <ImageView fitHeight="247.0" fitWidth="246.0" layoutX="215.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="215.0" AnchorPane.rightAnchor="217.459912109375">
+                     <image>
+                        <Image url="@img/aurum.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
          </children>
       </StackPane>
-      <Label fx:id="lblID" layoutX="916.0" layoutY="29.0" text="ID" textFill="white" />
-      <Button fx:id="btnIngresar" layoutX="732.0" layoutY="496.0" maxWidth="Infinity" prefHeight="55.0" prefWidth="349.0" style="-fx-background-color: #149020; -fx-border-color: white; -fx-text-fill: white;" text="INGRESAR">
-         <font>
-            <Font name="System Bold" size="24.0" />
-         </font>
-      </Button>
-      <ImageView fitWidth="350" layoutX="168.0" layoutY="135.0" preserveRatio="true">
-         <image>
-            <Image url="@img/imagen2.png" />
-         </image>
-      </ImageView>
    </children>
 </AnchorPane>
