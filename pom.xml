@@ -7,7 +7,7 @@
     <groupId>org.example</groupId>
     <artifactId>proyectoSistemasContables</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>proyectoSistemasContables</name>
+    <name>ProyectoSistemasContables</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

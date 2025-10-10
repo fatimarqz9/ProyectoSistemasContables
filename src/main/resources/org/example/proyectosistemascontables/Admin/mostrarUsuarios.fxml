@@ -11,9 +11,9 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane fx:id="anchorUsuarios" prefHeight="649.0" prefWidth="1044.0" style="-fx-background-color: #47E657;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.UsuariosController">
+<AnchorPane fx:id="anchorUsuarios" prefHeight="800.0" prefWidth="1030.0" style="-fx-background-color: #00401b;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.UsuariosController">
    <children>
-      <TableView fx:id="tvUsuarios" layoutX="52.0" layoutY="122.0" prefHeight="253.0" prefWidth="901.0" stylesheets="@../style/style.css">
+      <TableView fx:id="tvUsuarios" layoutX="38.0" layoutY="122.0" prefHeight="253.0" prefWidth="901.0" stylesheets="@../style/style.css" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0">
         <columns>
           <TableColumn fx:id="tcID" prefWidth="41.33334732055664" text="id" />
           <TableColumn fx:id="tcUsuario" prefWidth="90.6666488647461" text="usuario" />
@@ -27,14 +27,14 @@
             <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
          </columnResizePolicy>
       </TableView>
-      <AnchorPane fx:id="anchorform" layoutX="41.0" layoutY="388.0" prefHeight="253.0" prefWidth="923.0">
+      <AnchorPane fx:id="anchorform" layoutX="41.0" layoutY="388.0" prefHeight="253.0" prefWidth="923.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0">
          <children>
-            <RadioButton fx:id="rbTrue" layoutX="775.0" layoutY="77.0" mnemonicParsing="false" text="true">
+            <RadioButton fx:id="rbTrue" layoutX="775.0" layoutY="77.0" mnemonicParsing="false" text="true" textFill="#fefae0" AnchorPane.rightAnchor="65.40000000000005">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font>
             </RadioButton>
-            <RadioButton fx:id="rbFalse" layoutX="772.0" layoutY="130.0" mnemonicParsing="false" text="false">
+            <RadioButton fx:id="rbFalse" layoutX="772.0" layoutY="130.0" mnemonicParsing="false" text="false" textFill="#fefae0">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font>
@@ -63,7 +63,7 @@
                <font>
                   <Font name="System Bold" size="24.0" />
                </font></TextField>
-            <Label layoutX="785.0" layoutY="43.0" text="Activo">
+            <Label layoutX="785.0" layoutY="43.0" text="Activo" textFill="#fefae0">
                <font>
                   <Font name="System Bold" size="23.0" />
                </font>
@@ -74,9 +74,9 @@
                </font></Button>
          </children>
       </AnchorPane>
-      <Label layoutX="432.0" layoutY="14.0" text="USUARIOS">
+      <Label layoutX="424.0" layoutY="14.0" text="USUARIOS" textFill="#fefae0">
          <font>
-            <Font name="System Bold" size="36.0" />
+            <Font name="Tahoma Bold" size="36.0" />
          </font>
       </Label>
       <TextField fx:id="txtBuscar" layoutX="232.0" layoutY="71.0" prefHeight="43.0" prefWidth="524.0" promptText="Buscar usuario ">
