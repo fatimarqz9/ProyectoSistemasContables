@@ -39,7 +39,7 @@
                   <Font name="System Bold" size="24.0" />
                </font>
             </PasswordField>
-            <Button fx:id="btnOjo" maxHeight="46.0" prefHeight="36.0" prefWidth="39.0" style="-fx-background-color: transparent; -fx-text-fill: white;" StackPane.alignment="CENTER_RIGHT" />
+            <Button fx:id="btnOjo" StackPane.alignment="CENTER_RIGHT" maxHeight="46.0" prefHeight="36.0" prefWidth="39.0" style="-fx-background-color: transparent; -fx-text-fill: white;" />
          </children>
       </StackPane>
       <Label fx:id="lblID" layoutX="916.0" layoutY="29.0" text="ID" textFill="white" />

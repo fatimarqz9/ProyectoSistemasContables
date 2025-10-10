@@ -98,3 +98,17 @@
     /*-fx-border-width: 5px; /* Ancho del borde */
    /* -fx-border-style: solid; /* Estilo del borde */
 }
+
+.borde {
+-fx-border-color: transparent transparent #d99201 transparent;
+
+}
+
+.circle-logo {
+    -fx-background-color: #FEFAE0;
+    -fx-background-radius: 100%;
+    -fx-border-radius: 100%;
+    -fx-shape: "M100,0 A100,100 0 1,1 99.9,0 z"; /* forma circular */
+    -fx-position-shape: true;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 2);
+}

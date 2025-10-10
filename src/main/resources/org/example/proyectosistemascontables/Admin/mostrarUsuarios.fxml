@@ -27,48 +27,48 @@
             <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
          </columnResizePolicy>
       </TableView>
-      <AnchorPane fx:id="anchorform" layoutX="41.0" layoutY="381.0" prefHeight="253.0" prefWidth="923.0" visible="false">
+      <AnchorPane fx:id="anchorform" layoutX="41.0" layoutY="388.0" prefHeight="253.0" prefWidth="923.0">
          <children>
-            <RadioButton fx:id="rbTrue" layoutX="773.0" layoutY="52.0" mnemonicParsing="false" text="true">
+            <RadioButton fx:id="rbTrue" layoutX="775.0" layoutY="77.0" mnemonicParsing="false" text="true">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font>
             </RadioButton>
-            <RadioButton fx:id="rbFalse" layoutX="770.0" layoutY="105.0" mnemonicParsing="false" text="false">
+            <RadioButton fx:id="rbFalse" layoutX="772.0" layoutY="130.0" mnemonicParsing="false" text="false">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font>
             </RadioButton>
-            <TextField fx:id="txtNombre" layoutX="14.0" layoutY="17.0" prefHeight="53.0" prefWidth="303.0" promptText="nombre">
+            <TextField fx:id="txtNombre" layoutX="14.0" layoutY="37.0" prefHeight="53.0" prefWidth="303.0" promptText="nombre">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font></TextField>
-            <TextField fx:id="txtApellido" layoutX="14.0" layoutY="96.0" prefHeight="53.0" prefWidth="303.0" promptText="apellido">
+            <TextField fx:id="txtApellido" layoutX="14.0" layoutY="116.0" prefHeight="53.0" prefWidth="303.0" promptText="apellido">
                <font>
                   <Font name="System Bold" size="21.0" />
                </font></TextField>
-            <TextField fx:id="txtEmail" layoutX="14.0" layoutY="172.0" prefHeight="53.0" prefWidth="303.0" promptText="email">
+            <TextField fx:id="txtEmail" layoutX="14.0" layoutY="192.0" prefHeight="53.0" prefWidth="303.0" promptText="email">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font></TextField>
-            <TextField fx:id="txtUsuario" layoutX="394.0" layoutY="18.0" prefHeight="53.0" prefWidth="303.0" promptText="usuario">
+            <TextField fx:id="txtUsuario" layoutX="405.0" layoutY="37.0" prefHeight="53.0" prefWidth="303.0" promptText="usuario">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font></TextField>
-            <TextField fx:id="txtPassword" layoutX="394.0" layoutY="102.0" prefHeight="53.0" prefWidth="303.0" promptText="password">
+            <TextField fx:id="txtPassword" layoutX="405.0" layoutY="121.0" prefHeight="53.0" prefWidth="303.0" promptText="password">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font></TextField>
-            <TextField fx:id="txtRol" layoutX="394.0" layoutY="173.0" prefHeight="53.0" prefWidth="303.0" promptText="rol">
+            <TextField fx:id="txtRol" layoutX="405.0" layoutY="192.0" prefHeight="53.0" prefWidth="303.0" promptText="rol">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font></TextField>
-            <Label layoutX="783.0" layoutY="18.0" text="Activo">
+            <Label layoutX="785.0" layoutY="43.0" text="Activo">
                <font>
                   <Font name="System Bold" size="23.0" />
                </font>
             </Label>
-            <Button fx:id="btnActualizar" layoutX="747.0" layoutY="176.0" mnemonicParsing="false" prefHeight="51.0" prefWidth="161.0" text="actualizar">
+            <Button fx:id="btnActualizar" layoutX="749.0" layoutY="201.0" mnemonicParsing="false" prefHeight="51.0" prefWidth="161.0" text="actualizar">
                <font>
                   <Font name="System Bold" size="24.0" />
                </font></Button>
