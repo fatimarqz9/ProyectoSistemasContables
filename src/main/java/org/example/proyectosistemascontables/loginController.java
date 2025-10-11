@@ -121,6 +121,7 @@ public class loginController {
                 controladorScene2.recibirUser(user);// Pasamos el nombre al controlador de Scene2
                 // Cambiar la escena
                 Stage stage = (Stage) btnIngresar.getScene().getWindow();
+                stage.hide();
                 stage.setScene(new Scene(root));
                 stage.setMaximized(true);
                 stage.show();
@@ -136,6 +137,7 @@ public class loginController {
                 controladorScene2.recibirUser(user);// Pasamos el nombre al controlador de Scene2
                 // Cambiar la escena
                 Stage stage = (Stage) btnIngresar.getScene().getWindow();
+                stage.hide();
                 stage.setScene(new Scene(root));
                 stage.setMaximized(true);
                 stage.show();
@@ -151,6 +153,7 @@ public class loginController {
                 controladorScene2.recibirUser(user);// Pasamos el nombre al controlador de Scene2
                 // Cambiar la escena
                 Stage stage = (Stage) btnIngresar.getScene().getWindow();
+                stage.hide();
                 stage.setScene(new Scene(root));
                 stage.setMaximized(true);
                 stage.show();

@@ -2,6 +2,7 @@ package org.example.proyectosistemascontables;
 
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -25,6 +26,9 @@ public class ContadorController {
     private AnchorPane anchorRegistrar;
 
     @FXML
+    private AnchorPane anchorRegistrarPartida;
+
+    @FXML
     private AnchorPane anchords;
 
     @FXML
@@ -35,6 +39,9 @@ public class ContadorController {
 
     @FXML
     private Button btnPrincipal;
+
+    @FXML
+    private Button btnRegistrarPartida;
 
     @FXML
     private Button btnlibrodiario;
@@ -63,8 +70,10 @@ public class ContadorController {
     public void initialize(){
 
         botones.put(1, new Pair<>(btnPrincipal, anchords));
-        botones.put(2, new Pair<>(btnlibrodiario, anchorAdministrar));
-        botones.put(3, new Pair<>(btnLibroMayor, anchorRegistrar));
+        botones.put(2, new Pair<>(btnRegistrarPartida, anchorRegistrarPartida));
+        botones.put(3, new Pair<>(btnlibrodiario, anchorAdministrar));
+        botones.put(4, new Pair<>(btnLibroMayor, anchorRegistrar));
+
         // Agrega más botones aquí cuando tengas más
         // botones.put(3, new Pair<>(btnUsuarios, anchorUsuarios)); etc.
 
@@ -81,6 +90,7 @@ public class ContadorController {
 //                    controladorScene2.recibirUser(user);// Pasamos el nombre al controlador de Scene2
                 // Cambiar la escena
                 Stage stage = (Stage) btnCerrarSesion.getScene().getWindow();
+                stage.hide();
                 stage.setScene(new Scene(root));
                 stage.setMaximized(true);
                 stage.show();
@@ -90,9 +100,34 @@ public class ContadorController {
             }
         });
 
-        this.btnlibrodiario.setOnAction(e -> {
+        this.btnRegistrarPartida.setOnAction(e->{
             cambiarColor(this.boton, 2);
             this.boton = 2;
+            try {
+                FXMLLoader loader = new FXMLLoader(getClass().getResource("Contador/RegistrarPartida.fxml"));
+                Parent vista = loader.load();
+
+                // Pasar datos al controlador del nuevo FXML
+//                UsuariosController controlador = loader.getController();
+//                controlador.recibirID(Id);
+
+                // Reemplazar el contenido del AnchorPane
+                AnchorMostrar.getChildren().setAll(vista);
+
+                // Opcional: Anclar la vista cargada a todos los bordes
+                AnchorPane.setTopAnchor(vista, 0.0);
+                AnchorPane.setBottomAnchor(vista, 0.0);
+                AnchorPane.setLeftAnchor(vista, 0.0);
+                AnchorPane.setRightAnchor(vista, 0.0);
+
+            } catch (IOException exception) {
+                exception.printStackTrace();
+            }
+        });
+
+        this.btnlibrodiario.setOnAction(e -> {
+            cambiarColor(this.boton, 3);
+            this.boton = 3;
 
             try {
                 FXMLLoader loader = new FXMLLoader(getClass().getResource("Contador/libroDiario.fxml"));
@@ -118,8 +153,8 @@ public class ContadorController {
         });
 
         this.btnLibroMayor.setOnAction(e->{
-            cambiarColor(this.boton, 3);
-            this.boton = 3;
+            cambiarColor(this.boton, 4);
+            this.boton = 4;
 
             try {
                 FXMLLoader loader = new FXMLLoader(getClass().getResource("/org/example/proyectosistemascontables/Contador/libroMayor.fxml"));
@@ -179,8 +214,28 @@ public class ContadorController {
             Button btnAnterior = botones.get(btnAntes).getKey();
             AnchorPane anchorAnterior = botones.get(btnAntes).getValue();
 
-            anchorAnterior.setStyle("-fx-background-color: #149020;");
-            btnAnterior.setStyle("-fx-background-color: transparent; -fx-text-fill: white;");
+            anchorAnterior.setStyle("-fx-background-color: #FEFAE0;");
+            btnAnterior.setStyle("-fx-background-color: transparent; -fx-text-fill: #00401B;");
+
+            Node principalW = anchorAnterior.lookup("#principal_b");
+            Node principalG = anchorAnterior.lookup("#principal_g");
+            Node registrarW = anchorAnterior.lookup("#registrar_b");
+            Node registrarG = anchorAnterior.lookup("#registrar_g");
+            Node libroDW = anchorAnterior.lookup("#libro_diario_b");
+            Node libroDG = anchorAnterior.lookup("#libro_diario_g");
+            Node libroMB = anchorAnterior.lookup("#libro_mayor_b");
+            Node libroMG = anchorAnterior.lookup("#libro_mayor_g");
+
+            if (principalW != null) principalW.setVisible(false);
+            if (principalG != null) principalG.setVisible(true);
+            if (registrarW != null) registrarW.setVisible(false);
+            if (registrarG != null) registrarG.setVisible(true);
+            if (libroDW != null) libroDW.setVisible(false);
+            if (libroDG != null) libroDG.setVisible(true);
+            if (libroMB != null) libroMB.setVisible(false);
+            if (libroMG != null) libroMG.setVisible(true);
+
+
         }
 
         // Activar el nuevo botón
@@ -188,8 +243,26 @@ public class ContadorController {
             Button btnNuevo = botones.get(btnDespues).getKey();
             AnchorPane anchorNuevo = botones.get(btnDespues).getValue();
 
-            anchorNuevo.setStyle("-fx-background-color: #47E657;");
-            btnNuevo.setStyle("-fx-background-color: transparent; -fx-text-fill: black;");
+            anchorNuevo.setStyle("-fx-background-color: #00401b;");
+            btnNuevo.setStyle("-fx-background-color: transparent; -fx-text-fill: #fefae0;");
+
+            Node principalW = anchorNuevo.lookup("#principal_b");
+            Node principalG = anchorNuevo.lookup("#principal_g");
+            Node registrarW = anchorNuevo.lookup("#registrar_b");
+            Node registrarG = anchorNuevo.lookup("#registrar_g");
+            Node libroDW = anchorNuevo.lookup("#libro_diario_b");
+            Node libroDG = anchorNuevo.lookup("#libro_diario_g");
+            Node libroMB = anchorNuevo.lookup("#libro_mayor_b");
+            Node libroMG = anchorNuevo.lookup("#libro_mayor_g");
+
+            if (principalW != null) principalW.setVisible(true);
+            if (principalG != null) principalG.setVisible(false);
+            if (registrarW != null) registrarW.setVisible(true);
+            if (registrarG != null) registrarG.setVisible(false);
+            if (libroDW != null) libroDW.setVisible(true);
+            if (libroDG != null) libroDG.setVisible(false);
+            if (libroMB != null) libroMB.setVisible(true);
+            if (libroMG != null) libroMG.setVisible(false);
         }
     }
 

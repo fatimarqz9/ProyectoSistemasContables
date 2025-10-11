@@ -13,34 +13,48 @@
 #btnEditar{
 -fx-font-size: 12px;    /* Ajustar el tamaño de la fuente */
 }
-.table-column-header {
-    -fx-text-fill: #FF5733; /* Color naranja */
-    -fx-font-weight: bold;  /* Hacer el texto en negrita */
-    -fx-font-size: 14px;    /* Ajustar el tamaño de la fuente */
-}
 
 .combo-box {
-    -fx-background-color: #ff5733;
-    -fx-text-fill: white;
-    -fx-border-color: #00ff00;
-    -fx-border-width: 2px;
+    -fx-background-color: #D4AF37; /* dorado */
+    -fx-text-fill: #00401B;         /* verde oscuro */
+    -fx-border-color: #D99201;      /* dorado oscuro */
+    -fx-border-width: 2;
 }
 
-.combo-box .list-cell {
-    -fx-background-color: #333333;
-    -fx-text-fill: white;
+.combo-box:hover {
+    -fx-background-color: #E1C16E; /* dorado más claro al hover */
 }
 
 .combo-box .arrow {
-    -fx-background-color: #ff5733;
+    -fx-background-color: #00401B;
+}
+
+.combo-box .arrow:hover {
+    -fx-background-color: #00401B;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #FEFAE0;  /* fondo blanco */
+    -fx-text-fill: #00401B;         /* texto verde oscuro */
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: #B5C99A;  /* verde suave al hover */
+}
+
+.combo-box .list-cell:selected {
+    -fx-background-color: #FEFAE0;  /* verde principal seleccionado */
+    -fx-text-fill: #00401B;
 }
 
 .text-field {
-
-    -fx-background-radius: 15;   /* Radio de las esquinas redondeadas */
-    -fx-border-color: #4CAF50;   /* Color del borde */
+    -fx-background-radius: 5;   /* Radio de las esquinas redondeadas */
+    -fx-border-color: #d99201;   /* Color del borde */
     -fx-border-width: 2;         /* Grosor del borde */
-    -fx-border-radius: 15;       /* Esquinas redondeadas también para el borde */
+    -fx-border-radius: 5;       /* Esquinas redondeadas también para el borde */
+    -fx-background-color: #FEFAE0;
+    -fx-pref-width: 300px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 4);
 }
 .password-field {
     -fx-background-radius: 15;   /* Radio de las esquinas redondeadas */
@@ -97,4 +111,62 @@
     -fx-border-color: #4CAF50; /* Color del borde */
     /*-fx-border-width: 5px; /* Ancho del borde */
    /* -fx-border-style: solid; /* Estilo del borde */
+}
+
+/* Fondo general */
+.table-view {
+    -fx-background-color: #FEFAE0;
+    -fx-border-color: #D4AF37; /* borde dorado */
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 5;
+    -fx-table-cell-border-color: transparent;
+    -fx-control-inner-background: #FEFAE0;
+}
+
+/* Encabezado */
+.table-view .column-header-background {
+    -fx-background-color: #D4AF37; /* dorado */
+    -fx-background-radius: 6 6 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-text-fill: #00401B; /* verde oscuro */
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER;
+}
+
+/* Celdas y filas */
+.table-row-cell .table-cell {
+    -fx-text-fill: #00401B;
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8 12 8 12;
+}
+
+/* Filas alternadas */
+.table-row-cell:odd .table-cell {
+    -fx-background-color: #FEFAE0; /* fondo claro */
+}
+
+.table-row-cell:even .table-cell {
+    -fx-background-color: #F5F2D0; /* tono ligeramente más oscuro */
+}
+
+/* Hover */
+.table-row-cell:hover .table-cell {
+    -fx-background-color: #B5C99A; /* verde seco suave */
+}
+
+/* Selección */
+.table-row-cell:selected .table-cell {
+    -fx-background-color: #6B8E23; /* verde principal */
+    -fx-text-fill: white;
+}
+
+/* Bordes redondeados inferiores */
+.table-view .virtual-flow > .clipped-container > .sheet > .table-row-cell:last-child {
+    -fx-background-radius: 0 0 6 6;
 }

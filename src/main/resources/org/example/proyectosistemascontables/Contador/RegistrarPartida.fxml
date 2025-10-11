@@ -13,92 +13,124 @@
 <?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="649.0" prefWidth="1044.0" style="-fx-background-color: #8FB6FA;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.RegistrarPartidaController">
+<AnchorPane prefHeight="700.0" prefWidth="1044.0" style="-fx-background-color: #00401b;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.RegistrarPartidaController">
    <children>
-      <Label layoutX="255.0" layoutY="8.0" text="Registra Partida contable">
-         <font>
-            <Font name="System Bold" size="45.0" />
-         </font>
-      </Label>
-      <AnchorPane layoutX="643.0" layoutY="89.0" prefHeight="498.0" prefWidth="401.0" style="-fx-background-color: #0B61F4;">
+      <StackPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
          <children>
-            <Button fx:id="btnAdjuntar" layoutX="113.0" layoutY="54.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="220.0" text="Adjuntar documento">
-               <font>
-                  <Font name="System Bold" size="15.0" />
-               </font>
-            </Button>
-            <Label layoutX="113.0" layoutY="14.0" text="Documentos Adjuntos" textFill="#fdf5f5">
-               <font>
-                  <Font name="System Bold" size="21.0" />
-               </font>
-            </Label>
-            <ScrollPane fitToHeight="true" fitToWidth="true" layoutX="92.0" layoutY="109.0" prefHeight="328.0" prefWidth="261.0">
-               <content>
-                  <StackPane fx:id="pnDocumento" prefHeight="327.0" prefWidth="260.0" />
-               </content>
-            </ScrollPane>
-            <Button fx:id="btnAnterior" layoutX="104.0" layoutY="444.0" mnemonicParsing="false" text="anterior" />
-            <Button fx:id="btnSiguiente" layoutX="280.0" layoutY="444.0" mnemonicParsing="false" text="siguiente" />
-            <Label fx:id="lblPagina" layoutX="187.0" layoutY="448.0" text="Pagina 0 de 0" />
-            <TextArea fx:id="txtDocumento" layoutX="92.0" layoutY="108.0" prefHeight="328.0" prefWidth="261.0" />
-            <Button fx:id="btnzoommas" layoutX="46.0" layoutY="174.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="39.0" text="+" />
-            <Button fx:id="btnzoommenos" layoutX="46.0" layoutY="217.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="39.0" text="-" />
+            <AnchorPane prefHeight="701.0" prefWidth="1045.0" StackPane.alignment="CENTER">
+               <children>
+                  <AnchorPane prefHeight="700.0" prefWidth="1040.0" style="-fx-background-color: #fefae0; -fx-border-color: d99201;" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+                     <children>
+                        <AnchorPane layoutX="751.0" layoutY="101.0" prefHeight="498.0" prefWidth="401.0" style="-fx-background-color: #FEFAE0;" AnchorPane.rightAnchor="1.7999999999998408">
+                           <children>
+                              <Button fx:id="btnAdjuntar" layoutX="113.0" layoutY="54.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="220.0" style="-fx-background-color: #fefae0; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #d99201; -fx-border-width: 2;" text="Adjuntar documento">
+                                 <font>
+                                    <Font name="System Bold" size="15.0" />
+                                 </font>
+                              </Button>
+                              <Label layoutX="113.0" layoutY="14.0" text="Documentos Adjuntos" textFill="#fdf5f5">
+                                 <font>
+                                    <Font name="System Bold" size="21.0" />
+                                 </font>
+                              </Label>
+                              <ScrollPane fitToHeight="true" fitToWidth="true" layoutX="92.0" layoutY="109.0" prefHeight="328.0" prefWidth="261.0">
+                                 <content>
+                                    <StackPane fx:id="pnDocumento" prefHeight="327.0" prefWidth="260.0" />
+                                 </content>
+                              </ScrollPane>
+                              <Button fx:id="btnAnterior" layoutX="104.0" layoutY="444.0" mnemonicParsing="false" style="-fx-background-color: #fefae0; -fx-border-color: #d99201; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" text="Anterior">
+                                 <font>
+                                    <Font name="System Bold" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button fx:id="btnSiguiente" layoutX="280.0" layoutY="444.0" mnemonicParsing="false" style="-fx-background-color: #fefae0; -fx-border-color: #d99201; -fx-border-radius: 5; -fx-background-radius: 5; -fx-border-width: 2;" text="Siguiente">
+                                 <font>
+                                    <Font name="System Bold" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Label fx:id="lblPagina" layoutX="187.0" layoutY="448.0" text="Pagina 0 de 0" />
+                              <TextArea fx:id="txtDocumento" layoutX="92.0" layoutY="108.0" prefHeight="328.0" prefWidth="261.0" />
+                              <Button fx:id="btnzoommas" layoutX="46.0" layoutY="174.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="39.0" style="-fx-background-color: #fefae0; -fx-background-radius: 5; -fx-border-color: #d99201; -fx-border-radius: 5; -fx-border-width: 2;" text="+">
+                                 <font>
+                                    <Font name="System Bold" size="13.0" />
+                                 </font>
+                              </Button>
+                              <Button fx:id="btnzoommenos" layoutX="46.0" layoutY="217.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="39.0" style="-fx-background-color: #fefae0; -fx-border-color: #d99201; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" text="-">
+                                 <font>
+                                    <Font name="System Bold Italic" size="13.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="107.0" layoutY="101.0" prefHeight="498.0" prefWidth="643.0" style="-fx-background-color: #FEFAE0;" AnchorPane.leftAnchor="0.0">
+                           <children>
+                              <TableView fx:id="tbpartida" layoutX="55.0" layoutY="144.0" prefHeight="119.0" prefWidth="534.0" stylesheets="@../style/style.css">
+                                <columns>
+                                  <TableColumn fx:id="clCodigo" prefWidth="64.66669082641602" text="Codigo" />
+                                  <TableColumn fx:id="clCuenta" prefWidth="155.9999771118164" text="Cuenta" />
+                                    <TableColumn fx:id="clDebe" prefWidth="115.3333740234375" text="Debe ($)" />
+                                    <TableColumn fx:id="clHaber" prefWidth="100.6666259765625" text="Haber ($)" />
+                                    <TableColumn fx:id="clEditar" prefWidth="45.333282470703125" text="Editar" />
+                                    <TableColumn fx:id="clBorrar" prefWidth="44.0" text="Borrar" />
+                                </columns>
+                                 <columnResizePolicy>
+                                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                 </columnResizePolicy>
+                              </TableView>
+                              <Label layoutX="25.0" layoutY="14.0" prefHeight="28.0" prefWidth="65.0" text="Fecha" textFill="#00401b">
+                                 <font>
+                                    <Font name="System Bold" size="19.0" />
+                                 </font>
+                              </Label>
+                              <Label layoutX="18.0" layoutY="52.0" text="Concepto" textFill="#00401b">
+                                 <font>
+                                    <Font name="System Bold" size="19.0" />
+                                 </font>
+                              </Label>
+                              <DatePicker fx:id="txtFecha" layoutX="111.0" layoutY="12.0" prefHeight="31.0" prefWidth="478.0" style="-fx-background-color: #fefae0; -fx-border-color: #d99201; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" />
+                              <TextArea layoutX="111.0" layoutY="58.0" prefHeight="66.0" prefWidth="477.0" style="-fx-background-color: #fefae0; -fx-border-color: #d99201; -fx-border-width: 2; -fx-background-radius: 5; -fx-border-radius: 5;" />
+                              <ComboBox fx:id="cmbCuenta" layoutX="55.0" layoutY="342.0" prefHeight="42.0" prefWidth="139.0" promptText="Cuenta" stylesheets="@../style/style.css" />
+                              <TextField fx:id="txtDebe" layoutX="247.0" layoutY="342.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="42.0" prefWidth="178.0" promptText="Debe" style="-fx-background-color: #fefae0; -fx-border-color: #d99201; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" />
+                              <TextField fx:id="txtHaber" layoutX="439.0" layoutY="342.0" prefHeight="42.0" prefWidth="178.0" promptText="Haber" style="-fx-background-color: #fefae0; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #d99201; -fx-border-width: 2;" />
+                              <Button fx:id="btnAgregar" layoutX="210.0" layoutY="420.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="238.0" style="-fx-background-color: #00401B; -fx-text-fill: #FEFAE0; -fx-border-color: #D99201; -fx-border-width: 2; -fx-background-radius: 5; -fx-border-radius: 5;" text="Agregar">
+                                 <font>
+                                    <Font name="System Bold" size="16.0" />
+                                 </font>
+                              </Button>
+                              <Label layoutX="58.0" layoutY="263.0" text="Total" textFill="#00401b">
+                                 <font>
+                                    <Font name="System Bold" size="23.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lblTotalDebe" layoutX="297.0" layoutY="269.0" text="\$000000000" textFill="#00401b">
+                                 <font>
+                                    <Font name="System Bold" size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lblTotalHaber" layoutX="405.0" layoutY="269.0" text="\$000000000" textFill="#00401b">
+                                 <font>
+                                    <Font name="System Bold" size="15.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </AnchorPane>
+                        <Label layoutX="429.0" layoutY="24.0" text="Registra Partida contable" textFill="#00401b">
+                           <font>
+                              <Font name="System Bold" size="45.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="211.0" layoutY="57.0" text="Datos de la partida" textFill="#00401b">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font>
+                        </Label>
+                        <Button fx:id="btnCancelar" layoutX="863.0" layoutY="620.0" mnemonicParsing="false" style="-fx-background-color: #fefae0; -fx-border-color: #d99201; -fx-border-radius: 5; -fx-background-radius: 5; -fx-border-width: 2; -fx-font-weight: bold;" text="Cancelar" />
+                        <Button fx:id="btnGuardarTodo" layoutX="703.0" layoutY="620.0" mnemonicParsing="false" style="-fx-background-color: #fefae0; -fx-border-color: #d99201; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2; -fx-font-weight: bold;" text="Guardar todo" />
+                     </children>
+                  </AnchorPane>
+               </children>
+            </AnchorPane>
          </children>
-      </AnchorPane>
-      <AnchorPane layoutY="89.0" prefHeight="498.0" prefWidth="643.0" style="-fx-background-color: #639AF8;">
-         <children>
-            <TableView fx:id="tbpartida" layoutX="55.0" layoutY="144.0" prefHeight="119.0" prefWidth="534.0">
-              <columns>
-                <TableColumn fx:id="clCodigo" prefWidth="64.66669082641602" text="Codigo" />
-                <TableColumn fx:id="clCuenta" prefWidth="155.9999771118164" text="Cuenta" />
-                  <TableColumn fx:id="clDebe" prefWidth="115.3333740234375" text="Debe ($)" />
-                  <TableColumn fx:id="clHaber" prefWidth="100.6666259765625" text="Haber ($)" />
-                  <TableColumn fx:id="clEditar" prefWidth="45.333282470703125" text="Editar" />
-                  <TableColumn fx:id="clBorrar" prefWidth="44.0" text="Borrar" />
-              </columns>
-               <columnResizePolicy>
-                  <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
-               </columnResizePolicy>
-            </TableView>
-            <Label layoutX="35.0" layoutY="14.0" text="Fecha" textFill="WHITE">
-               <font>
-                  <Font name="System Bold" size="19.0" />
-               </font>
-            </Label>
-            <Label layoutX="18.0" layoutY="52.0" text="Concepto" textFill="WHITE">
-               <font>
-                  <Font name="System Bold" size="19.0" />
-               </font>
-            </Label>
-            <DatePicker fx:id="txtFecha" layoutX="111.0" layoutY="12.0" prefHeight="31.0" prefWidth="372.0" />
-            <TextArea layoutX="111.0" layoutY="58.0" prefHeight="66.0" prefWidth="372.0" />
-            <ComboBox fx:id="cmbCuenta" layoutX="55.0" layoutY="342.0" prefHeight="42.0" prefWidth="139.0" promptText="Cuenta" />
-            <TextField fx:id="txtDebe" layoutX="247.0" layoutY="342.0" prefHeight="42.0" prefWidth="149.0" promptText="debe" />
-            <TextField fx:id="txtHaber" layoutX="439.0" layoutY="342.0" prefHeight="42.0" prefWidth="150.0" promptText="Haber" />
-            <Button fx:id="btnAgregar" layoutX="210.0" layoutY="420.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="238.0" text="Agregar" />
-            <Label layoutX="58.0" layoutY="263.0" text="Total" textFill="WHITE">
-               <font>
-                  <Font name="System Bold" size="23.0" />
-               </font>
-            </Label>
-            <Label fx:id="lblTotalDebe" layoutX="297.0" layoutY="269.0" text="\$000000000" textFill="WHITE">
-               <font>
-                  <Font name="System Bold" size="15.0" />
-               </font>
-            </Label>
-            <Label fx:id="lblTotalHaber" layoutX="405.0" layoutY="269.0" text="\$000000000" textFill="#fff9f9">
-               <font>
-                  <Font name="System Bold" size="15.0" />
-               </font>
-            </Label>
-         </children>
-      </AnchorPane>
-      <Label layoutX="14.0" layoutY="58.0" text="Datos de la partida" textFill="WHITE">
-         <font>
-            <Font name="System Bold" size="21.0" />
-         </font>
-      </Label>
-      <Button fx:id="btnGuardarTodo" layoutX="552.0" layoutY="609.0" mnemonicParsing="false" text="Guardar todo" />
-      <Button fx:id="btnCancelar" layoutX="661.0" layoutY="609.0" mnemonicParsing="false" text="Cancelar" />
+      </StackPane>
    </children>
 </AnchorPane>

@@ -2,6 +2,7 @@ package org.example.proyectosistemascontables;
 
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.geometry.Pos;
 import javafx.scene.Parent;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
@@ -127,7 +128,7 @@ public class UsuariosController {
             protected void updateItem(Button button, boolean b) {
                 super.updateItem(button, b);
                 // Cargar la imagen
-                Image image = new Image(getClass().getResourceAsStream("/org/example/proyectosistemascontables/img/pen.png"));
+                Image image = new Image(getClass().getResourceAsStream("/org/example/proyectosistemascontables/img/editar.png"));
                 // Crear un ImageView y asignar la imagen al ImageView
                 ImageView imageView = new ImageView(image);
 
@@ -138,8 +139,9 @@ public class UsuariosController {
 
                 // Establecer la imagen en el botón
                 Button btneditar = new Button("",imageView);
-                btneditar.setStyle("-fx-background-color:  #2C3539;");
-                btneditar.setContentDisplay(ContentDisplay.CENTER);
+                btneditar.setStyle("-fx-background-color: transparent;");
+                btneditar.setContentDisplay(ContentDisplay.GRAPHIC_ONLY);
+                btneditar.setAlignment(Pos.CENTER);
 
                 if (b){
                     setGraphic(null);
@@ -174,7 +176,7 @@ public class UsuariosController {
             protected void updateItem(Button button, boolean b) {
                 super.updateItem(button, b);
                 // Cargar la imagen
-                Image image = new Image(getClass().getResourceAsStream("/org/example/proyectosistemascontables/img/remove.png"));
+                Image image = new Image(getClass().getResourceAsStream("/org/example/proyectosistemascontables/img/borrar.png"));
                 // Crear un ImageView y asignar la imagen al ImageView
                 ImageView imageView = new ImageView(image);
 
@@ -185,8 +187,9 @@ public class UsuariosController {
 
                 // Establecer la imagen en el botón
                 Button btnEliminar = new Button("",imageView);
-                btnEliminar.setStyle("-fx-background-color:  #2C3539;");
-                btnEliminar.setContentDisplay(ContentDisplay.CENTER);
+                btnEliminar.setStyle("-fx-background-color: transparent;");
+                btnEliminar.setContentDisplay(ContentDisplay.GRAPHIC_ONLY);
+                btnEliminar.setAlignment(Pos.CENTER);
                 if (b){
                     setGraphic(null);
                 }else {

@@ -4,6 +4,10 @@ module org.example.proyectosistemascontables {
     requires java.sql;
     requires jbcrypt;
     requires javafx.media;
+    requires org.apache.pdfbox;
+    requires OpenViewerFX;
+    requires java.desktop;
+    requires javafx.swing;
 
 
     opens org.example.proyectosistemascontables.modelos to javafx.base;

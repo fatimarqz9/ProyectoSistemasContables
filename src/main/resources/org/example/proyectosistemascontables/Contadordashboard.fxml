@@ -5,95 +5,150 @@
 <?import javafx.scene.image.Image?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="649.0" prefWidth="1300.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.ContadorController">
+<AnchorPane prefHeight="700.0" prefWidth="1280.0" style="-fx-background-color: #00401B;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.ContadorController">
    <children>
-      <AnchorPane prefHeight="649.0" prefWidth="259.0" style="-fx-background-color: #149020;">
-         <children>
-            <Button fx:id="btnCerrarSesion" layoutX="88.0" layoutY="559.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="153.0" style="-fx-background-color: #47E657;" text="Cerrar sesion" textFill="WHITE">
-               <font>
-                  <Font name="System Bold" size="16.0" />
-               </font>
-            </Button>
-            <ImageView fitHeight="55.0" fitWidth="52.0" layoutX="17.0" layoutY="561.0" pickOnBounds="true" preserveRatio="true">
-               <image>
-                  <Image url="@img/cuenta.png" />
-               </image>
-            </ImageView>
-            <ImageView fitHeight="43.0" fitWidth="51.0" layoutX="109.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
-               <image>
-                  <Image url="@img/ren-ren.png" />
-               </image>
-            </ImageView>
-            <AnchorPane fx:id="anchorAdministrar" layoutX="3.0" layoutY="158.0" prefHeight="55.0" prefWidth="255.0" style="-fx-background-color: #149020; -fx-border-color: black;">
+      <BorderPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <left>
+            <AnchorPane maxWidth="1.7976931348623157E308" minWidth="300.0" prefHeight="700.0" prefWidth="300.0" style="-fx-background-color: #FEFAE0;" BorderPane.alignment="CENTER">
                <children>
-                  <ImageView fitHeight="28.0" fitWidth="28.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                  <AnchorPane layoutY="559.0" prefHeight="55.0" prefWidth="300.0" AnchorPane.bottomAnchor="20.0">
+                     <children>
+                        <Button fx:id="btnCerrarSesion" alignment="CENTER_RIGHT" layoutX="43.0" mnemonicParsing="false" prefHeight="55.0" prefWidth="182.0" style="-fx-background-color: #fefae0; -fx-text-fill: #00401B; -fx-border-color: #00401B; -fx-border-radius: 11; -fx-background-radius: 11; -fx-border-width: 2;" text="Cerrar sesion" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="16.0" />
+                           </font>
+                        </Button>
+                        <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="56.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@img/salida.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </AnchorPane>
+                  <ImageView fitHeight="118.0" fitWidth="113.0" layoutX="96.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
                      <image>
-                        <Image url="@img/libro-de-diario.png" />
+                        <Image url="@img/aurum.png" />
                      </image>
                   </ImageView>
-                  <Button fx:id="btnlibrodiario" layoutX="55.0" layoutY="6.0" mnemonicParsing="false" prefHeight="43.0" prefWidth="185.0" style="-fx-background-color: transparent;" text="Libro diario" textFill="WHITE">
+                  <AnchorPane fx:id="anchorAdministrar" layoutY="275.0" prefHeight="55.0" prefWidth="300.0">
+                     <children>
+                        <ImageView fx:id="libro_diario_g" fitHeight="40.0" fitWidth="40.0" layoutX="38.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@img/libro-diario.png" />
+                           </image>
+                        </ImageView>
+                        <Button fx:id="btnlibrodiario" layoutX="97.0" layoutY="6.0" mnemonicParsing="false" prefHeight="43.0" prefWidth="166.0" style="-fx-background-color: transparent;" text="Libro diario" textFill="#00401b">
+                           <font>
+                              <Font name="System Bold" size="17.0" />
+                           </font>
+                        </Button>
+                        <ImageView fx:id="libro_diario_b" fitHeight="45.0" fitWidth="42.0" layoutX="37.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                           <image>
+                              <Image url="@img/libro-diario-blanco.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </AnchorPane>
+                  <Label alignment="CENTER" layoutY="132.0" prefHeight="18.0" prefWidth="300.0" text="AURUM FINANCE" textAlignment="CENTER" textFill="#00401b">
                      <font>
-                        <Font name="System Bold" size="12.0" />
+                        <Font name="System Bold" size="20.0" />
                      </font>
-                  </Button>
+                  </Label>
+                  <AnchorPane fx:id="anchorRegistrar" layoutY="331.0" prefHeight="55.0" prefWidth="300.0">
+                     <children>
+                        <ImageView fx:id="libro_mayor_g" fitHeight="40.0" fitWidth="40.0" layoutX="37.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@img/libro-mayor.png" />
+                           </image>
+                        </ImageView>
+                        <Button fx:id="btnLibroMayor" layoutX="88.0" layoutY="6.0" mnemonicParsing="false" prefHeight="43.0" prefWidth="185.0" style="-fx-background-color: transparent;" text="Libro mayor" textFill="#00401b">
+                           <font>
+                              <Font name="System Bold" size="17.0" />
+                           </font>
+                        </Button>
+                        <ImageView fx:id="libro_mayor_b" fitHeight="40.0" fitWidth="40.0" layoutX="37.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                           <image>
+                              <Image url="@img/libro-mayor%20(1).png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </AnchorPane>
+                  <Label fx:id="lblID" layoutX="17.0" layoutY="12.0" />
+                  <AnchorPane fx:id="anchords" layoutY="163.0" prefHeight="55.0" prefWidth="300.0">
+                     <children>
+                        <ImageView fx:id="principal_g" fitHeight="40.0" fitWidth="40.0" layoutX="43.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@img/casa.png" />
+                           </image>
+                        </ImageView>
+                        <Button fx:id="btnPrincipal" layoutX="92.0" layoutY="6.0" mnemonicParsing="false" prefHeight="43.0" prefWidth="185.0" style="-fx-background-color: transparent;" text="Principal" textFill="#00401b">
+                           <font>
+                              <Font name="System Bold" size="17.0" />
+                           </font>
+                        </Button>
+                        <ImageView fx:id="principal_b" fitHeight="40.0" fitWidth="40.0" layoutX="43.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                           <image>
+                              <Image url="@img/casa%20(1).png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane fx:id="anchorRegistrarPartida" layoutY="219.0" prefHeight="55.0" prefWidth="299.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+                     <children>
+                        <ImageView fx:id="registrar_g" fitHeight="40.0" fitWidth="40.0" layoutX="41.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@img/contabilidad.png" />
+                           </image>
+                        </ImageView>
+                        <Button fx:id="btnRegistrarPartida" layoutX="101.79999999999998" layoutY="4.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="165.0" style="-fx-background-color: transparent;" text="Registrar Partida" textFill="#00401b" AnchorPane.rightAnchor="32.60000000000002">
+                           <font>
+                              <Font name="System Bold" size="17.0" />
+                           </font>
+                        </Button>
+                        <ImageView fx:id="registrar_b" fitHeight="40.0" fitWidth="61.0" layoutX="41.0" layoutY="7.0" pickOnBounds="true" preserveRatio="true" visible="false">
+                           <image>
+                              <Image url="@img/contabilidad-blanco.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </AnchorPane>
                </children>
             </AnchorPane>
-            <Label layoutX="73.0" layoutY="72.0" text="Nombre del sistema" textFill="#fffdfd">
-               <font>
-                  <Font name="System Bold" size="12.0" />
-               </font>
-            </Label>
-            <AnchorPane fx:id="anchorRegistrar" layoutX="3.0" layoutY="213.0" prefHeight="55.0" prefWidth="255.0" style="-fx-background-color: #149020; -fx-border-color: black;">
+         </left>
+         <center>
+            <AnchorPane fx:id="AnchorMostrar" maxWidth="1.7976931348623157E308" prefHeight="700.0" prefWidth="1040.0" style="-fx-background-color: #00401B;" BorderPane.alignment="CENTER">
                <children>
-                  <ImageView fitHeight="28.0" fitWidth="28.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
-                     <image>
-                        <Image url="@img/libro-de-diario.png" />
-                     </image>
-                  </ImageView>
-                  <Button fx:id="btnLibroMayor" layoutX="55.0" layoutY="6.0" mnemonicParsing="false" prefHeight="43.0" prefWidth="185.0" style="-fx-background-color: transparent;" text="Libro mayor" textFill="WHITE">
-                     <font>
-                        <Font name="System Bold" size="12.0" />
-                     </font>
-                  </Button>
+                  <AnchorPane layoutX="27.0" layoutY="27.0" prefHeight="646.0" prefWidth="930.0" style="-fx-background-color: #fefae0; -fx-border-color: d99201; -fx-border-width: 2; -fx-background-radius: 22; -fx-border-radius: 22;" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+                     <children>
+                        <Label fx:id="lblRol" layoutX="858.0" layoutY="56.0" text="rol" textFill="#00401b" AnchorPane.rightAnchor="48.00000000000002">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblUser" layoutX="845.0" layoutY="20.0" text="user" textFill="#00401b" AnchorPane.rightAnchor="45.4">
+                           <font>
+                              <Font name="System Bold" size="25.0" />
+                           </font>
+                        </Label>
+                        <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="769.0" layoutY="18.0" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="131.0">
+                           <image>
+                              <Image url="@img/cuenta.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="34.0" layoutY="83.0" prefHeight="54.0" prefWidth="906.0" text="Bienvenido a Aurum Finance!" AnchorPane.leftAnchor="34.0" AnchorPane.rightAnchor="2.400000000000091">
+                           <font>
+                              <Font name="System Bold" size="36.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="410.0" layoutY="321.0" text="Dashboard en Proceso" />
+                     </children>
+                  </AnchorPane>
                </children>
             </AnchorPane>
-            <Label fx:id="lblID" layoutX="17.0" layoutY="12.0" />
-            <AnchorPane fx:id="anchords" layoutX="3.0" layoutY="102.0" prefHeight="55.0" prefWidth="255.0" style="-fx-background-color: #47E657; -fx-border-color: black;">
-               <children>
-                  <ImageView fitHeight="28.0" fitWidth="28.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
-                     <image>
-                        <Image url="@img/libro-de-diario.png" />
-                     </image>
-                  </ImageView>
-                  <Button fx:id="btnPrincipal" layoutX="55.0" layoutY="6.0" mnemonicParsing="false" prefHeight="43.0" prefWidth="185.0" style="-fx-background-color: transparent;" text="Principal">
-                     <font>
-                        <Font name="System Bold" size="12.0" />
-                     </font>
-                  </Button>
-               </children>
-            </AnchorPane>
-         </children>
-      </AnchorPane>
-      <AnchorPane fx:id="AnchorMostrar" layoutX="259.0" prefHeight="649.0" prefWidth="1044.0" style="-fx-background-color: #47E657;">
-         <children>
-            <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="205.0" layoutY="86.0" pickOnBounds="true" preserveRatio="true">
-               <image>
-                  <Image url="@img/hombre.png" />
-               </image>
-            </ImageView>
-            <Label fx:id="lblUser" layoutX="245.0" layoutY="244.0" text="user">
-               <font>
-                  <Font name="System Bold" size="26.0" />
-               </font>
-            </Label>
-            <Label fx:id="lblRol" layoutX="254.0" layoutY="282.0" text="rol">
-               <font>
-                  <Font name="System Bold" size="26.0" />
-               </font>
-            </Label>
-         </children>
-      </AnchorPane>
+         </center>
+      </BorderPane>
    </children>
 </AnchorPane>
