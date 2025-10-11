@@ -5,45 +5,84 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="649.0" prefWidth="1044.0" style="-fx-background-color: #19B829;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.RegistrarUsuarioController">
+<AnchorPane prefHeight="700.0" prefWidth="1080.0" style="-fx-background-color: #00401B;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.proyectosistemascontables.RegistrarUsuarioController">
    <children>
-      <TextField fx:id="txtNombre" layoutX="74.0" layoutY="160.0" prefHeight="47.0" prefWidth="337.0" promptText="nombre">
-         <font>
-            <Font name="System Bold" size="18.0" />
-         </font>
-      </TextField>
-      <TextField fx:id="txtApellido" layoutX="74.0" layoutY="274.0" prefHeight="47.0" prefWidth="337.0" promptText="apellido">
-         <font>
-            <Font name="System Bold" size="18.0" />
-         </font>
-      </TextField>
-      <TextField fx:id="txtEmail" layoutX="74.0" layoutY="379.0" prefHeight="47.0" prefWidth="337.0" promptText="email">
-         <font>
-            <Font name="System Bold" size="18.0" />
-         </font>
-      </TextField>
-      <TextField fx:id="txtUsuario" layoutX="522.0" layoutY="160.0" prefHeight="47.0" prefWidth="337.0" promptText="usuario">
-         <font>
-            <Font size="18.0" />
-         </font>
-      </TextField>
-      <TextField fx:id="txtPassword" layoutX="522.0" layoutY="274.0" prefHeight="47.0" prefWidth="337.0" promptText="password">
-         <font>
-            <Font name="System Bold" size="18.0" />
-         </font>
-      </TextField>
-      <Button fx:id="btnRegistrar" layoutX="289.0" layoutY="498.0" mnemonicParsing="false" prefHeight="53.0" prefWidth="358.0" text="Registrar">
-         <font>
-            <Font name="System Bold" size="24.0" />
-         </font>
-      </Button>
-      <Label layoutX="436.0" layoutY="54.0" text="REGISTRO">
-         <font>
-            <Font name="System Bold" size="36.0" />
-         </font>
-      </Label>
-      <ComboBox fx:id="txtRol" layoutX="522.0" layoutY="379.0" prefHeight="47.0" prefWidth="337.0" promptText="Rol" />
+      <StackPane layoutX="90.0" layoutY="50.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" AnchorPane.bottomAnchor="50.0" AnchorPane.leftAnchor="90.0" AnchorPane.rightAnchor="90.0" AnchorPane.topAnchor="50.0">
+         <children>
+            <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="560.0" prefWidth="900.0" style="-fx-background-color: #FEFAE0; -fx-background-radius: 22; -fx-border-radius: 22; -fx-border-color: #d99201; -fx-border-width: 2;">
+               <children>
+                  <TextField fx:id="txtNombre" layoutX="60.0" layoutY="176.0" prefHeight="47.0" prefWidth="337.0" promptText="Nombre" stylesheets="@../style/style.css">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </TextField>
+                  <TextField fx:id="txtApellido" layoutX="60.0" layoutY="293.0" prefHeight="47.0" prefWidth="337.0" promptText="Apellido" stylesheets="@../style/style.css">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </TextField>
+                  <TextField fx:id="txtEmail" layoutX="61.0" layoutY="398.0" prefHeight="47.0" prefWidth="337.0" promptText="Email" stylesheets="@../style/style.css">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </TextField>
+                  <TextField fx:id="txtUsuario" layoutX="528.0" layoutY="176.0" prefHeight="47.0" prefWidth="337.0" promptText="Usuario" stylesheets="@../style/style.css">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </TextField>
+                  <TextField fx:id="txtPassword" layoutX="528.0" layoutY="293.0" prefHeight="47.0" prefWidth="337.0" promptText="Password" stylesheets="@../style/style.css">
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </TextField>
+                  <Button fx:id="btnRegistrar" layoutX="270.0" layoutY="483.0" mnemonicParsing="false" prefHeight="53.0" prefWidth="358.0" style="-fx-background-color: #00401b; -fx-border-color: #D99201; -fx-background-radius: 11; -fx-border-radius: 11; -fx-border-width: 2;" text="Registrar" textFill="#fefae0">
+                     <font>
+                        <Font name="System Bold" size="24.0" />
+                     </font>
+                  </Button>
+                  <Label alignment="CENTER" layoutX="241.0" layoutY="41.0" text="REGISTRO DE USUARIOS" textFill="#00401b">
+                     <font>
+                        <Font name="System Bold" size="36.0" />
+                     </font>
+                  </Label>
+                  <ComboBox fx:id="txtRol" layoutX="528.0" layoutY="398.0" prefHeight="47.0" prefWidth="300.0" promptText="Rol" style="-fx-border-radius: 5; -fx-background-radius: 5;" stylesheets="@../style/style.css" />
+                  <Label layoutX="61.0" layoutY="147.0" style="-fx-text-fill: #00401b;" text="Ingrese el nombre del usuario" textFill="#fefae0">
+                     <font>
+                        <Font name="Tahoma Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="60.0" layoutY="253.0" style="-fx-text-fill: #00401b;" text="Ingrese el apellido del usuario" textFill="#fefae0">
+                     <font>
+                        <Font name="Tahoma Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="60.0" layoutY="365.0" style="-fx-text-fill: #00401b;" text="Ingrese el correo del usuario" textFill="#fefae0">
+                     <font>
+                        <Font name="Tahoma Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="528.0" layoutY="139.0" style="-fx-text-fill: #00401b;" text="Ingrese el usuario" textFill="#fefae0">
+                     <font>
+                        <Font name="Tahoma Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="528.0" layoutY="253.0" style="-fx-text-fill: #00401b;" text="Ingrese la contraseña del usuario" textFill="#fefae0">
+                     <font>
+                        <Font name="Tahoma Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="528.0" layoutY="365.0" style="-fx-text-fill: #00401b;" text="Ingrese el rol del nuevo usuario" textFill="#fefae0">
+                     <font>
+                        <Font name="Tahoma Bold" size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+         </children>
+      </StackPane>
    </children>
 </AnchorPane>

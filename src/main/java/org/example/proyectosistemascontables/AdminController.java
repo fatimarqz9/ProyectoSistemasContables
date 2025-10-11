@@ -2,10 +2,12 @@ package org.example.proyectosistemascontables;
 
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
+import javafx.scene.image.ImageView;
 import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 import javafx.util.Pair;
@@ -50,6 +52,12 @@ public class AdminController {
     @FXML
     private Label lblUser;
 
+    @FXML
+    private ImageView user_green;
+
+    @FXML
+    private ImageView user_white;
+
 
 
 
@@ -85,6 +93,7 @@ public class AdminController {
 //                    controladorScene2.recibirUser(user);// Pasamos el nombre al controlador de Scene2
                     // Cambiar la escena
                     Stage stage = (Stage) btnCerrarSesion.getScene().getWindow();
+                    stage.hide();
                     stage.setMaximized(true);
                     stage.setScene(new Scene(root));
                     stage.show();
@@ -124,6 +133,7 @@ public class AdminController {
         this.btnRegister.setOnAction(e->{
             cambiarColor(this.boton, 3);
             this.boton = 3;
+
 
             try {
                 FXMLLoader loader = new FXMLLoader(getClass().getResource("Admin/RegistrarUsuarios.fxml"));
@@ -178,22 +188,51 @@ public class AdminController {
 
 
     private void cambiarColor(int btnAntes, int btnDespues) {
-        // Desactivar el botón anterior
+        // 🔹 Desactivar botón anterior
         if (botones.containsKey(btnAntes)) {
             Button btnAnterior = botones.get(btnAntes).getKey();
             AnchorPane anchorAnterior = botones.get(btnAntes).getValue();
 
-            anchorAnterior.setStyle("-fx-background-color: #149020;");
-            btnAnterior.setStyle("-fx-background-color: transparent; -fx-text-fill: white;");
+            anchorAnterior.setStyle("-fx-background-color: #FEFAE0;");
+            btnAnterior.setStyle("-fx-background-color: transparent; -fx-text-fill: #00401B;");
+
+            // Buscar los íconos dentro del AnchorPane y cambiar visibilidad
+            Node userWhite = anchorAnterior.lookup("#user_white");
+            Node userGreen = anchorAnterior.lookup("#user_green");
+            Node adminWhite = anchorAnterior.lookup("#admin_white");
+            Node adminGreen = anchorAnterior.lookup("#admin_green");
+            Node dashWhite = anchorAnterior.lookup("#dash_white");
+            Node dashGreen = anchorAnterior.lookup("#dash_green");
+
+            if (userWhite != null) userWhite.setVisible(false);
+            if (userGreen != null) userGreen.setVisible(true);
+            if (adminWhite != null) adminWhite.setVisible(false);
+            if (adminGreen != null) adminGreen.setVisible(true);
+            if (dashWhite != null) dashWhite.setVisible(false);
+            if (dashGreen != null) dashGreen.setVisible(true);
         }
 
-        // Activar el nuevo botón
+        // 🔹 Activar nuevo botón
         if (botones.containsKey(btnDespues)) {
             Button btnNuevo = botones.get(btnDespues).getKey();
             AnchorPane anchorNuevo = botones.get(btnDespues).getValue();
 
-            anchorNuevo.setStyle("-fx-background-color: #47E657;");
-            btnNuevo.setStyle("-fx-background-color: transparent; -fx-text-fill: black;");
+            anchorNuevo.setStyle("-fx-background-color: #00401B;");
+            btnNuevo.setStyle("-fx-background-color: transparent; -fx-text-fill: #FEFAE0;");
+
+            Node userWhite = anchorNuevo.lookup("#user_white");
+            Node userGreen = anchorNuevo.lookup("#user_green");
+            Node adminWhite = anchorNuevo.lookup("#admin_white");
+            Node adminGreen = anchorNuevo.lookup("#admin_green");
+            Node dashWhite = anchorNuevo.lookup("#dash_white");
+            Node dashGreen = anchorNuevo.lookup("#dash_green");
+
+            if (userWhite != null) userWhite.setVisible(true);
+            if (userGreen != null) userGreen.setVisible(false);
+            if (adminWhite != null) adminWhite.setVisible(true);
+            if (adminGreen != null) adminGreen.setVisible(false);
+            if (dashWhite != null) dashWhite.setVisible(true);
+            if (dashGreen != null) dashGreen.setVisible(false);
         }
     }
 
